@@ -1,4 +1,4 @@
-# Here are the details about what each file does:
+## Here are the details about what each file does:
 
 * eulerGraph.m : The file contains the algorithm for printing the Euler's Circuit and Euler's Path.
 
