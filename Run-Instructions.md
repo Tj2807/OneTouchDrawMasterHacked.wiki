@@ -6,4 +6,4 @@
 
 * Just run the file.Soon a image will be opened showing all the vertices numbered, and also there will be an output giving you edges to traverse (Represented y vertex numbers) in the perfect sequence.
 
-###Yo Bitches!
+###Yo Bitch!
