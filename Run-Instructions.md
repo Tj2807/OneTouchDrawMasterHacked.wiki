@@ -1,9 +1,25 @@
-## Instructions to run Project (Currently without ADB)
+## Instructions to run Project
 
-* Download the image of screenshot of a level and put it in images folder.Name it img. (All of this will be automated soon.)
+# Setting up ADB tools
+* Download ADB tools in your system.
+* For wireless operartion make sure that your PC and Android device are in the same network.
+* Go to Settings->About device->Status->IP address and note the IP address.
+* Open command prompt in the same folder and enter the following commands.
+      adb devices
+      adb connect 192.168.64.101
+Replace the IP address with yours.
+* Make a folder in your sdcard as screenshots are stored in that folder. Give the path of that folder in the startGamePlay.m file. Change the line below according to your destination folder.
+system('adb shell screencap -p /sdcard/oneTouchImages/img.png');
 
-* Open File OneTouchDraw.m , import the image to workspace.  Make sure the folder is added to Matlab path with all its subfolders and files.
+# However there is one catch :(
+Our image processing code considers the image size as 1200x1920 pixels. You have to tinker around with the values to make it work according to resolution of your android device.
 
-* Just run the file.Soon a image will be opened showing all the vertices numbered, and also there will be an output giving you edges to traverse (Represented y vertex numbers) in the perfect sequence.
+# The Cool part
+If u have done all the above mentioned things correctly then you are ready to run the game.
+* Open any stage(upto 60) in One touch Draw season 1.
+* Make sure that PC and android device are connected.
+* Make sure that folder in which screenshots are stored is empty.
+* Run startGamePlay.m
 
-###Yo Bitch!
+
+###And see the magic!!
