@@ -5,8 +5,10 @@
 * For wireless operartion make sure that your PC and Android device are in the same network.
 * Go to Settings->About device->Status->IP address and note the IP address.
 * Open command prompt in the same folder and enter the following commands.
-      adb devices
-      adb connect 192.168.64.101
+      
+adb devices
+adb connect 192.168.64.101
+
 Replace the IP address with yours.
 * Make a folder in your sdcard as screenshots are stored in that folder. Give the path of that folder in the startGamePlay.m file. Change the line below according to your destination folder.
 system('adb shell screencap -p /sdcard/oneTouchImages/img.png');
