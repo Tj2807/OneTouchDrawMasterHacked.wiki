@@ -2,7 +2,7 @@
 
 
 ### The Project Currently can:
-1. Solve the game levels till 50.(Encounters red edges.)
+1. Solve the game levels till 60.(Encounters red edges.)
 2. Annote the vertices for testing purposes.
 
 
