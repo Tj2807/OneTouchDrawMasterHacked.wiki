@@ -9,3 +9,7 @@
 * showAnnotatedImg.m : File contains the function required to annotate the image.This function is called in above file.
 
 * thresh_tool.m : Another file containing function for Image Processing.Is called within the first Image processing file.
+
+* findColor.m : This function file takes RGB values of a pixel and gives color of that pixel as a character. Used to find colors of lines and circles in OneTouchDraw.m file.
+
+**startGamePlay.m : This file sets up ADB connection. After setting up the ADB connection with the android device, this m- file must be called to start the game.
